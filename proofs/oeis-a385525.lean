@@ -20,7 +20,7 @@ private theorem magnitudes_sorted {d : ℕ} (v : Fin d → ℤ) :
   List.sortedLE_insertionSort
 
 private theorem congruent_iff {d : ℕ} (u v : Fin d → ℤ) :
-    Congruent u v ↔ magnitudes u = magnitudes v := by
+    OMA.S_oeis_a385525.Congruent u v ↔ magnitudes u = magnitudes v := by
   constructor
   · rintro ⟨s, hs⟩
     have h : (List.ofFn fun j => (u j).natAbs).Perm (List.ofFn fun j => (v j).natAbs) := by
